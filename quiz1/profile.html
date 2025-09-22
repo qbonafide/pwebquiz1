@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />    
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="gradient-background">
+    <div class="bg-white flex justify-between container mx-auto py-5 px-10">
+        <h1 class="text-2xl font-bold text-gray-600 text-center">Christina Tan</h1>
+        <ul class="flex text-xl font-bold text-gray-600 space-x-10">
+            <li><a href="./homepage.html" class="hover:text-[#E45A92]">Homepage</a></li>
+            <li><a href="./profile.html" class="hover:text-[#E45A92]">Profile</a></li>
+            <li><a href="./hometown.html" class="hover:text-[#E45A92]">Hometown</a></li>
+            <li><a href="./food.html" class="hover:text-[#E45A92]">Local Foods</a></li>
+            <li><a href="./tourist.html" class="hover:text-[#E45A92]">Tourist Places</a></li>
+            <li><button id="button" class="hover:text-[#E45A92]">Dark Mode</button></li>
+        </ul>
+    </div>
+
+    <div class="justify-center mx-auto pt-20 pb-10 px-55">
+        <h1 class="switch text-4xl font-extrabold text-gray-600 text-center pb-5">About Me</h1>
+        <p class="switch text-lg font-normal text-gray-600 text-center">
+            Hi, I'm Christina, an undergraduate student in Informatics Engineering at Institut Teknologi Sepuluh Nopember. I'm currently exploring CTFs and cybersecurity as a beginner, and lately I've also been learning about web development. I enjoy picking up new skills and look forward to growing while contributing to tech and society.
+        </p>
+    </div>
+
+    <div class="grid grid-cols-3">
+        <div class="bg-white rounded-2xl ml-20 mr-10 my-10 pt-5">
+            <h1 class="text-4xl font-extrabold text-gray-600 text-center mb-7">Education</h1>
+            <ul class="text-lg text-gray-600 pl-5 font-semibold">
+                <li class="mb-5">Institut Teknologi Sepuluh Nopember
+                    <p class="text-sm font-normal text-gray-600 mb-3">August 2024 - Present</p>
+                    <ul class="list-disc list-outside pl-6 text-sm font-normal text-gray-600 space-y-1 pr-3">
+                        <li>Undergraduate Degree of Informatics Engineering</li>
+                        <li>GPA: 3.72/4.00</li>
+                        <li>Experience: Staff of TPKB ITS, Member of UKM Cyber Security (UCS) ITS</li>
+                    </ul>
+                </li>
+                <li>SMAN 3 Batam
+                    <p class="text-sm font-normal text-gray-600 mb-3">July 2021 - April 2024</p>
+                    <ul class="list-disc list-outside pl-6 text-sm font-normal text-gray-600 space-y-1 pr-3">
+                        <li>Natural Science</li>
+                        <li>Grade: 88.98/100</li>
+                        <li>Experience: Smanti's Computer Club, Girl's Exploring STEM (GExS)</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl mx-15 my-10 pt-5">
+            <h1 class="text-4xl font-extrabold text-gray-600 text-center mb-7">Skills</h1>
+            <ul class="text-lg text-gray-600 pl-5 font-semibold">
+                <li class="mb-5">Hard Skills
+                    <ul class="list-disc list-outside pl-6 text-sm font-normal text-gray-600 space-y-1 pr-3">
+                        <li>Microsoft Office</li>
+                        <li>C/C++, Java, JavaScript</li>
+                    </ul>
+                </li>
+                <li class="mb-5">Soft Skills
+                    <ul class="list-disc list-outside pl-6 text-sm font-normal text-gray-600 space-y-1 pr-3">
+                        <li>Time management</li>
+                        <li>Problem Solving</li>
+                        <li>Communication</li>
+                    </ul>
+                </li>
+                <li>Certifications
+                    <ul class="list-disc list-outside pl-6 text-sm font-normal text-gray-600 space-y-1 pr-3">
+                        <li>English as Foreign Language ITS</li>
+                        <li>LKMM Pra-TD</li>
+                        <li>LKMW</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl mr-20 ml-10 my-10 pt-5 pb-90">
+            <h1 class="text-4xl font-extrabold text-gray-600 text-center mb-7">Interest</h1>
+             <ul class="list-disc list-outside text-lg text-gray-600 pl-10 font-semibold">
+                <li>Cybersecurity</li>
+                <li>CTF</li>
+                <li>Web Development</li>
+
+            </ul>
+        </div>
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>

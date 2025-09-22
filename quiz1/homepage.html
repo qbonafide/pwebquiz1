@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Homepage</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />    
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="gradient-background">
+    <div class="bg-white flex justify-between container mx-auto py-5 px-10">
+        <h1 class="text-2xl font-bold text-gray-600 text-center">Christina Tan</h1>
+        <ul class="flex text-xl font-bold text-gray-600 space-x-10">
+            <li><a href="./homepage.html" class="hover:text-[#E45A92]">Homepage</a></li>
+            <li><a href="./profile.html" class="hover:text-[#E45A92]">Profile</a></li>
+            <li><a href="./hometown.html" class="hover:text-[#E45A92]">Hometown</a></li>
+            <li><a href="./food.html" class="hover:text-[#E45A92]">Local Foods</a></li>
+            <li><a href="./tourist.html" class="hover:text-[#E45A92]">Tourist Places</a></li>
+            <li><button id="button" class="hover:text-[#E45A92]">Dark Mode</button></li>
+        </ul>
+    </div>
+
+    <div class="grid grid-cols-2">
+        <div class="space-y-6 px-25 py-30">
+            <h2 class="switch text-4xl font-bold text-gray-600">Hi,</h2>
+            <h1 class="text-6xl font-extrabold text-[#E45A92]">I'm Christina</h1>
+            <p class="switch text-gray-600 text-lg">Undergraduate student at Informatics Engineering Institut Teknologi Sepuluh Nopember.</p>
+            <a href="mailto:christinatan504@gmail.com">
+                <i class="switch2 fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://wa.me/6285765592589">
+                <i class="switch2 fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/helloitschristinaa">
+                <i class="switch2 fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/christina-tan-b55966297?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                <i class="switch2 fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/qbonafide">
+                <i class="switch2 fa-brands fa-github"></i>
+            </a>
+
+        </div>
+
+        <div class="mx-auto my-15 h-90 w-85 rounded-t-full overflow-hidden bg-white">
+            <img src="./images/imageprofile.jpg" class="h-full w-full object-cover">
+        </div>
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>

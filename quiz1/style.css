@@ -1,0 +1,33 @@
+.gradient-background {
+  background: linear-gradient(300deg, #BFECFF, #CDC1FF, #FFF6E3, #FFCCEA);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.fa-brands, .fa-envelope {
+  font-size: 30px;
+  color: #4B5563;
+}
+
+.gradient-background.dark {
+  background: linear-gradient(300deg,#17153B,#2E236C,#433D8B,#C8ACD6);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+  color: white; 
+}
+
+.fa-brands.dark, .fa-envelope.dark {
+  font-size: 30px;
+  color: white;
+}
+
+
+
+
+

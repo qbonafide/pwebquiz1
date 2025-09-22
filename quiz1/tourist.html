@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tourist Places</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />    
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="gradient-background">
+    <div class="bg-white flex justify-between container mx-auto py-5 px-10">
+        <h1 class="text-2xl font-bold text-gray-600 text-center">Christina Tan</h1>
+        <ul class="flex text-xl font-bold text-gray-600 space-x-10">
+            <li><a href="./homepage.html" class="hover:text-[#E45A92]">Homepage</a></li>
+            <li><a href="./profile.html" class="hover:text-[#E45A92]">Profile</a></li>
+            <li><a href="./hometown.html" class="hover:text-[#E45A92]">Hometown</a></li>
+            <li><a href="./food.html" class="hover:text-[#E45A92]">Local Foods</a></li>
+            <li><a href="./tourist.html" class="hover:text-[#E45A92]">Tourist Places</a></li>
+            <li><button id="button" class="hover:text-[#E45A92]">Dark Mode</button></li>
+        </ul>
+    </div>
+
+    <div class="justify-center mx-auto pt-20 pb-10 px-55">
+        <h1 class="switch text-4xl font-extrabold text-gray-600 text-center pb-5">Places to Go in Batam</h1>
+        <p class="switch text-lg font-normal text-gray-600 text-center mb-15">Don't know where to go? Check out these places</p>
+    </div>
+
+    <div class="grid grid-cols-2">
+        <div class="bg-white rounded-2xl ml-30 mr-10 my-10 pt-5">
+            <h1 class="text-2xl font-extrabold text-gray-600 text-center pb-6">Mega Wisata Ocarina Batam</h1>
+            <img src="./images/ocarina.jpg" class="h-50 w-85 mx-auto rounded-2xl">
+            <p class="text-center text-gray-600 font-normal pt-2">Source: thetravelintern.com</p>
+            <p class="text-lg font-normal text-gray-600 text-justify mx-10 my-7">
+                Mega Wisata Ocarina is more than just an amusement park—it’s a seaside destination that combines fun rides with a relaxing coastal vibe. Spread across 40 hectares, the area offers plenty of attractions and open spaces, making it perfect whether you’re up for adventure or simply want to unwind and enjoy the sea breeze.
+            </p>
+        </div>
+
+        <div class="bg-white rounded-2xl mr-30 ml-10 my-10 pt-5">
+            <h1 class="text-2xl px-3 font-extrabold text-gray-600 text-center pb-6">Nongsa Beach</h1>
+            <img src="./images/pantainongsa.jpg" class="h-50 w-85 mx-auto rounded-2xl">
+            <p class="text-center text-gray-600 font-normal pt-2">Source: TribunBatam.id/Ichwan Nur Fadillah</p>
+            <p class="text-lg font-normal text-gray-600 text-justify mx-10 my-7">
+                Nongsa Beach, located on the northern side of Batam Island, faces the waters bordering Singapore and Malaysia. With its soft white sand and clear blue sea, it’s a perfect spot for swimming, snorkeling, or simply enjoying a relaxing picnic by the shore.
+            </p>
+        </div>
+
+        <div class="bg-white rounded-2xl ml-30 mr-10 my-10 pt-5">
+            <h1 class="text-2xl px-3 font-extrabold text-gray-600 text-center pb-6">Taman Rusa Sekupang</h1>
+            <img src="./images/tamanrusa.jpg" class="h-50 w-85 mx-auto rounded-2xl">
+            <p class="text-center text-gray-600 font-normal pt-2">Source: bpbatam.go.id</p>
+            <p class="text-lg font-normal text-gray-600 text-justify mx-10 my-7">
+                Taman Rusa Sekupang is a great spot for both locals and visitors in Batam. Here, you can see and even feed the deer by buying food provided by the park for just Rp 5,000–10,000 per pack. Besides deer, there are also pigeons, rabbits, and swans to enjoy. The park also offers cozy gazebos to relax in and plenty of photo spots, from treehouses to a mini Stonehenge.
+            </p>
+        </div>
+
+        <div class="bg-white rounded-2xl mr-30 ml-10 my-10 pt-5">
+            <h1 class="text-2xl px-3 font-extrabold text-gray-600 text-center pb-6">Jembatan Barelang 1-6</h1>
+            <img src="./images/barelang1.jpg" class="h-50 w-85 mx-auto rounded-2xl">
+            <p class="text-center text-gray-600 font-normal pt-2">Source: wikipedia.org</p>
+            <p class="text-lg font-normal text-gray-600 text-justify mx-10 my-7">
+                Barelang Bridge is a chain of six bridges connecting Batam, Rempang, and Galang Islands, hence the name Barelang. The bridges link several islands in the Riau Archipelago, including Batam, Tonton, Nipah, Rempang, Galang, and Galang Baru. A popular weekend spot, Barelang is not only known for its stunning views but also a favorite photography destination for capturing scenic landscapes.
+            </p>
+        </div>
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>
